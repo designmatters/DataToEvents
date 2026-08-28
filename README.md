@@ -1,5 +1,7 @@
 # DataToEvents
 
+[![CI](https://github.com/designmatters/DataToEvents/actions/workflows/ci.yml/badge.svg)](https://github.com/designmatters/DataToEvents/actions/workflows/ci.yml)
+
 **Turn any data you can poll into a stream of change events.**
 
 Point it at a source you can only read — a partner's REST API, a directory service, a legacy
