@@ -1,0 +1,24 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DataToEvents/DataToEvents.csproj" />
+    <Project Path="src/DataToEvents.Postgres/DataToEvents.Postgres.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DataToEvents.Tests/DataToEvents.Tests.csproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/QuickStart/QuickStart.csproj" />
+    <Project Path="samples/CustomEvents/CustomEvents.csproj" />
+    <Project Path="samples/PostgresDurable/PostgresDurable.csproj" />
+    <Project Path="samples/RestApi/RestApi.csproj" />
+    <Project Path="samples/CsvDropFolder/CsvDropFolder.csproj" />
+    <Project Path="samples/SqliteTable/SqliteTable.csproj" />
+    <Project Path="samples/WebhookDelivery/WebhookDelivery.csproj" />
+    <Project Path="samples/PriceAlerts/PriceAlerts.csproj" />
+    <Project Path="samples/MultiFeed/MultiFeed.csproj" />
+    <Project Path="samples/WebDashboard/WebDashboard.csproj" />
+  </Folder>
+  <Folder Name="/docs/">
+    <File Path="README.md" />
+  </Folder>
+</Solution>
